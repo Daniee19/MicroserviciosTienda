@@ -1,0 +1,66 @@
+### Archivos de ayuda y compilación ###
+HELP.md
+target/
+build/
+out/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Maven Wrapper ###
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/timing.properties
+
+### Archivos de configuración ###
+application.properties
+application.yml
+application-local.properties
+application-dev.yml
+application-test.yml
+application-*.yml
+application-*.properties
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse / Spring Tool Suite ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### Visual Studio Code ###
+.vscode/
+
+### Logs ###
+*.log
+logs/
+log/
+*.out
+
+### Sistema operativo ###
+.DS_Store
+Thumbs.db
+
+### Archivos temporales ###
+*.tmp
+*.bak
+*.swp
+*.swo
+~$*
